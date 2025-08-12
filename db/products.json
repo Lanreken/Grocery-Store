@@ -1,0 +1,38 @@
+[
+  {
+    "id": "331bd086-f51e-4589-b7a7-328c83a5222c",
+    "storeName": "FreshMart",
+    "goods": "Rice",
+    "unitPrice": "2500.00",
+    "quantity": 10,
+    "totalPrice": "25000.00",
+    "isAvailable": true
+  },
+  {
+    "id": "40441da7-bac4-4487-beb7-21248403cdfe",
+    "storeName": "Green Grocer",
+    "goods": "Gino Tomatoes",
+    "unitPrice": "200.00",
+    "quantity": 0,
+    "totalPrice": "0.00",
+    "isAvailable": false
+  },
+  {
+    "id": "38b65999-afe3-466f-bc38-20da82d1a0ca",
+    "storeName": "Self Satisfy Love Store",
+    "goods": "Vibrator",
+    "unitPrice": "25000.00",
+    "quantity": 48,
+    "totalPrice": "1200000.00",
+    "isAvailable": true
+  },
+  {
+    "id": "9f4333bc-084c-4e2a-980e-0275e48b201e",
+    "storeName": "Self Satisfy Love Store",
+    "goods": "Baby Oil",
+    "unitPrice": "2500.00",
+    "quantity": 0,
+    "totalPrice": "0.00",
+    "isAvailable": false
+  }
+]
